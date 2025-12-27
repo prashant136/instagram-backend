@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: instagram-backend
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/instagram_db
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update   # dev only
+    show-sql: true
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+server:
+  port: 8080
+
+
+#Host name/address: localhost
+#Port: 5432
+#Maintenance database: postgres
+#Username: postgres
+#Password: postgres
